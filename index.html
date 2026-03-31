@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Fashion Stylist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>👗 AI Fashion Stylist</h1>
+
+  <div class="form">
+    <textarea id="wardrobe" placeholder="Enter your wardrobe (e.g., white shirt, black jeans, sneakers)"></textarea>
+
+    <input type="text" id="weather" placeholder="Weather (e.g., 28°C sunny)">
+
+    <select id="occasion">
+      <option value="casual">Casual</option>
+      <option value="work">Work</option>
+      <option value="party">Party</option>
+      <option value="sporty">Sporty</option>
+    </select>
+
+    <button onclick="generateOutfit()">Generate Outfit</button>
+  </div>
+
+  <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
